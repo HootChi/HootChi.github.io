@@ -1,0 +1,30 @@
+{
+  "name": "SeoroCut",
+  "name_ko": "서로컷",
+  "summary": "Trade the camera and make a travel postcard together.",
+  "summary_ko": "폰을 건네며 찍은 두 장의 사진을 여행 엽서로 만듭니다.",
+  "since": "2026-12-04",
+  "links": [
+    {
+      "label": "About",
+      "label_ko": "앱 소개",
+      "href": "index.html"
+    },
+    {
+      "label": "Privacy",
+      "label_ko": "개인정보 처리방침",
+      "href": "privacy/"
+    },
+    {
+      "label": "Terms",
+      "label_ko": "이용약관",
+      "href": "terms/"
+    },
+    {
+      "label": "Support",
+      "label_ko": "고객 지원",
+      "href": "support/"
+    }
+  ],
+  "contact": "attostudio.support@gmail.com"
+}
