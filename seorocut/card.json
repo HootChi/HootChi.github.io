@@ -6,6 +6,10 @@
   "since": "2026-12-04",
   "links": [
     {
+      "label": "App Store",
+      "href": "https://apps.apple.com/kr/app/%ED%95%9C%EC%BB%B742/id6843014378"
+    },
+    {
       "label": "About",
       "label_ko": "앱 소개",
       "href": "index.html"
