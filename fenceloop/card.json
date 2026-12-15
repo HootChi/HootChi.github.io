@@ -1,0 +1,35 @@
+{
+  "name": "Wolf at the Fence!",
+  "name_ko": "늑대가 나타났다!",
+  "summary": "Follow the clues, fence in the sheep and leave the wolves outside.",
+  "summary_ko": "양은 안으로, 늑대는 밖으로! 숫자를 단서 삼아 울타리를 잇고 매일 새로운 퍼즐에 도전하세요.",
+  "since": "2026-12-15",
+  "contact": "attostudio.support@gmail.com",
+  "links": [
+    {
+      "label": "About the game",
+      "label_ko": "게임 소개",
+      "href": "index.html"
+    },
+    {
+      "label": "Android test status",
+      "label_ko": "Android 테스트 안내",
+      "href": "index.html#join"
+    },
+    {
+      "label": "Privacy Policy",
+      "label_ko": "개인정보 처리방침",
+      "href": "privacy/"
+    },
+    {
+      "label": "Terms of Use",
+      "label_ko": "이용약관",
+      "href": "terms/"
+    },
+    {
+      "label": "Support",
+      "label_ko": "고객 지원",
+      "href": "support/"
+    }
+  ]
+}

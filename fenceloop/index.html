@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>늑대가 나타났다! · Wolf at the Fence!</title>
+<meta name="description" content="양은 안으로, 늑대는 밖으로! 숫자를 단서 삼아 울타리를 잇고 매일 새로운 퍼즐에 도전하세요. Follow the clues, fence in the sheep and leave the wolves outside.">
+<link rel="canonical" href="https://hootchi.github.io/fenceloop/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atto Studio">
+<meta property="og:title" content="늑대가 나타났다! · Wolf at the Fence!">
+<meta property="og:description" content="양은 안으로, 늑대는 밖으로! 숫자를 단서 삼아 울타리를 잇고 매일 새로운 퍼즐에 도전하세요. Follow the clues, fence in the sheep and leave the wolves outside.">
+<meta property="og:url" content="https://hootchi.github.io/fenceloop/">
+<meta property="og:image" content="https://hootchi.github.io/fenceloop/img/banner.png">
+<meta property="og:image:width" content="1024"><meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="늑대가 나타났다! · Wolf at the Fence!">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f8f7f2; --card: #fff; --fg: #213b32; --muted: #59675f;
+  --line: #dce3db; --accent: #29604a; --tint: #edf4ed; --notice: #fff8e7;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15231e; --card: #1d3027; --fg: #edf2e9; --muted: #b6c5ba; --line: #385044; --accent: #b8dfc5; --tint: #273f32; --notice: #3b3424; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif; }
+main { width: min(100%, 980px); margin: 0 auto; padding: 24px 24px 64px; }
+h1,h2,h3,h4,p,ul,ol,dl { margin-top: 0; }
+h1,h2,h3,h4 { line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin-bottom: 0; }
+h2 { font-size: 1.5rem; margin-bottom: 0; }
+h3 { font-size: 1.28rem; margin-bottom: 18px; }
+h4 { font-size: 1.05rem; margin-bottom: 10px; }
+p { margin-bottom: 16px; }
+p:last-child { margin-bottom: 0; }
+p,li,dd { overflow-wrap: anywhere; }
+:lang(ko),:lang(ja) { word-break: keep-all; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+[id] { scroll-margin-top: 24px; }
+.site { margin-bottom: 20px; font-weight: 700; }
+.site a { text-decoration: none; }
+.banner { display: block; width: 100%; height: auto; aspect-ratio: 1024/500; border: 1px solid var(--line); border-radius: 20px; }
+.title { display: flex; gap: 16px; align-items: center; margin: 28px 0 16px; }
+.title img { width: 72px; height: 72px; flex: none; border-radius: 18px; }
+.title h1 { min-width: 0; }
+.title .en,.title .ja { display: block; margin-top: 4px; color: var(--muted); font-size: 1.05rem; font-weight: 600; }
+.pitch { font-size: 1.05rem; margin-bottom: 6px; }
+.pitch + .pitch { color: var(--muted); font-size: .97rem; }
+.platform-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.hero-platforms { margin-top: 28px; }
+.platform-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--card); }
+.platform-card h2,.platform-card h4,.platform-card p { margin: 0; }
+.platform-card h2 { font-size: 1.1rem; }
+.platform-card .button { margin-top: auto; }
+.status { display: inline-block; padding: 3px 10px; border-radius: 6px; background: var(--tint); color: var(--accent); font-size: .85rem; font-weight: 700; }
+.status.testing { color: var(--muted); background: var(--bg); border: 1px solid var(--line); }
+.button { display: inline-flex; justify-content: center; align-items: center; min-width: 0; max-width: 100%; min-height: 44px; padding: 9px 16px; border: 1px solid var(--accent); border-radius: 10px; background: var(--accent); color: var(--bg); font-size: .95rem; font-weight: 700; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
+.button.secondary { background: var(--card); color: var(--accent); border-color: var(--line); }
+.button:hover { filter: brightness(.94); }
+.language-nav { display: flex; flex-wrap: wrap; gap: 10px; padding: 24px 0; margin: 12px 0 0; }
+.language-nav a { display: inline-block; min-height: 42px; padding: 6px 18px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); text-decoration: none; font-weight: 600; }
+.language-section { margin-top: 32px; }
+.language-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 24px; border-top: 2px solid var(--accent); }
+.language-heading>a { font-size: .85rem; flex: none; }
+.section-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 16px 0 24px; font-size: .9rem; }
+.content-block { margin-bottom: 32px; padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+.features { padding-left: 1.2em; margin-bottom: 0; }
+.features li+li { margin-top: 16px; }
+.muted { color: var(--muted); font-size: .9rem; }
+.shots { display: flex; gap: 16px; list-style: none; padding: 0 0 12px; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; }
+.shots li { flex: 0 0 calc((100% - 48px)/4); min-width: 0; scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.shots.landscape { flex-wrap: wrap; }
+.shots.landscape li { flex-basis: calc((100% - 16px)/2); }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: .9rem; margin-bottom: 0; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+.section-heading { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.section-heading h3 { margin: 0; }
+.android-test { border-color: var(--accent); }
+.notice { padding: 18px 20px; background: var(--tint); border-radius: 12px; margin: 20px 0; }
+.notice h4 { font-size: 1rem; }
+.notice p { font-size: .95rem; }
+.notice.payment { background: var(--notice); }
+.test-steps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; list-style: none; padding: 0; margin: 24px 0; counter-reset: step; }
+.test-steps>li { position: relative; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+.step-number { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin-bottom: 12px; border-radius: 50%; color: var(--bg); background: var(--accent); font-weight: 700; }
+.test-steps p { font-size: .95rem; }
+.test-steps .button { width: 100%; }
+.test-steps .muted { margin-top: 12px; font-size: .8rem; }
+.test-notes { padding-top: 4px; color: var(--muted); font-size: .9rem; }
+.test-notes h4 { color: var(--fg); font-size: .95rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+footer { padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer p { margin: 16px 0 0; }
+@media(max-width: 640px) {
+  main { padding: 18px 16px 48px; }
+  .banner { border-radius: 14px; }
+  .title { margin-top: 22px; gap: 12px; }
+  .title img { width: 60px; height: 60px; border-radius: 14px; }
+  .platform-grid,.test-steps { grid-template-columns: 1fr; }
+  .platform-card,.content-block { padding: 20px; }
+  .content-block { border-radius: 14px; margin-bottom: 24px; }
+  .platform-card .button { width: 100%; }
+  .language-heading { align-items: flex-start; }
+  .section-nav { gap: 8px 16px; }
+  .shots li { flex-basis: 60%; }
+  .shots.landscape { flex-wrap: nowrap; }
+  .shots.landscape li { flex-basis: 90%; }
+  .notice { padding: 16px; }
+  .test-steps>li { padding: 18px; }
+  dl { grid-template-columns: 1fr; gap: 0; }
+  dd { margin-bottom: 8px; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="site"><a href="https://hootchi.github.io/" rel="noreferrer">← Atto Studio</a></p>
+<header class="hero" id="top">
+<img class="banner" src="img/banner.png" width="1024" height="500" alt="늑대가 나타났다! · Wolf at the Fence!">
+<div class="title"><img src="img/icon.png" width="72" height="72" alt=""><h1>늑대가 나타났다!<span class="en" lang="en">Wolf at the Fence!</span></h1></div>
+<p class="pitch">양은 안으로, 늑대는 밖으로! 숫자를 단서 삼아 울타리를 잇고 매일 새로운 퍼즐에 도전하세요.</p>
+<p class="pitch" lang="en">Follow the clues, fence in the sheep and leave the wolves outside.</p>
+<div class="platform-grid hero-platforms" aria-label="출시 상태 · Release status">
+<article class="platform-card"><h2>iPhone</h2><p class="status">출시 준비 중 · Coming soon</p><a class="button" href="#download">출시 준비 안내 · Release information</a></article>
+<article class="platform-card"><h2>Android</h2><p class="status testing">출시 준비 중 · Coming soon</p><a class="button secondary" href="#join">테스트 상태 · Test status</a></article>
+</div><nav class="language-nav" aria-label="Language"><a href="#korean" lang="ko">한국어</a><a href="#english" lang="en">English</a><a href="#japanese" lang="ja">日本語</a><a href="#chinese" lang="zh-Hant">繁體中文（台灣）</a><a href="#russian" lang="ru">Русский</a></nav>
+</header>
+<section id="korean" lang="ko" class="language-section">
+<div class="language-heading"><h2>한국어</h2><a href="#top">맨 위로 ↑</a></div>
+<nav class="section-nav" aria-label="페이지 안내"><a href="#about">앱 소개</a><a href="#features">주요 기능</a><a href="#screenshots">스크린샷</a><a href="#download">출시 및 다운로드</a><a href="#join">Android 비공개 테스트</a><a href="#contact">문의 및 지원</a></nav>
+<div class="content-block" id="about" data-section="about"><h3>앱 소개</h3><p>늑대가 양 바로 옆까지 다가왔어요. 둘 사이에 울타리를 세웠다면, 이제 어느 쪽으로 이어 볼까요?</p><p>칸에 적힌 숫자는 네 변 중 몇 곳에 선을 그어야 하는지 알려 줘요. 선이 갈라지거나 교차하지 않게 이어서 하나의 고리를 완성하세요. 한 변씩 누르거나 점에서 점으로 손가락을 끌어 선을 그어 보세요. 선이 들어갈 수 없는 곳은 ×로 표시하세요.</p></div>
+<div class="content-block" id="features" data-section="features"><h3>주요 기능</h3>
+<ul class="features"><li><strong>양과 늑대</strong> — 양 떼를 울타리로 둘러싸고 늑대는 모두 밖에 남겨 두세요.</li><li><strong>기본 울타리치기</strong> — 숫자만 보고 고리가 지나갈 길을 찾아보세요.</li><li><strong>외계인의 지구 수집</strong> — 외계인이 부탁한 물건만 광선으로 둘러싸세요. 새 물건을 모을 때마다 도감에서 외계인의 엉뚱한 관찰 기록을 읽을 수 있어요.</li><li>스테이지는 원하는 순서로 골라 풀어 보세요. 데일리 퍼즐은 매일 한국 시각 자정에 새로 열려요. 그날의 퍼즐을 하나라도 풀면 연속 기록이 이어지고, 그날 안에 모두 풀면 스탬프를 받아요. 놓친 퍼즐은 달력에서 다시 풀 수 있어요. 퍼즐을 완성하면 걸린 시간과 사용한 힌트 수가 나와요.</li><li>목양견 보리를 부르면 더는 선을 그을 수 없는 곳에 작은 ×를 표시해 줘요. 첫 초대는 무료이고 그 퍼즐을 다시 풀 때도 보리가 함께해요. 무료 힌트는 모든 모드를 통틀어 하루 세 번 쓸 수 있어요. 힌트를 눌러 어디를 살펴볼지 먼저 확인하세요. 새로 그을 선을 공개할 때만 힌트를 사용해요.</li><li>로그인 없이 오프라인으로 퍼즐을 풀 수 있고 진도는 기기에 저장돼요. 상점에서 보리 이용권과 추가 힌트를 확인하세요. 구매와 보상형 광고는 선택 사항이에요. 이용하려면 인터넷 연결이 필요해요. 설정에서 언어를 바꾸거나 다크 모드, 굵은 선, 그림 이름 표시를 켤 수 있어요.</li></ul></div>
+<div class="content-block" id="screenshots" data-section="screenshots"><h3>스크린샷</h3><p class="muted">옆으로 밀거나 스크롤하면 다른 화면도 볼 수 있어요.</p><ul class="shots"><li><img loading="lazy" src="img/ko-sheep.png" width="1080" height="1920" alt="양과 늑대"></li><li><img loading="lazy" src="img/ko-classic.png" width="1080" height="1920" alt="기본 울타리치기"></li><li><img loading="lazy" src="img/ko-alien.png" width="1080" height="1920" alt="외계인의 지구 수집"></li><li><img loading="lazy" src="img/ko-home.png" width="1080" height="1920" alt="홈 화면"></li></ul></div>
+<div class="content-block" id="download" data-section="download"><h3>출시 및 다운로드</h3><p>아직 다운로드할 수 없습니다. 출시 후 여기에 스토어 링크를 안내합니다.</p><div class="platform-grid"><article class="platform-card"><h4>iPhone</h4><p class="status">출시 준비 중</p>
+<dl><dt>지원 환경</dt><dd>iOS 16.0+</dd><dt>지원 언어</dt><dd>영어 · 한국어 · 일본어 · 중국어 번체 · 러시아어</dd></dl></article><article class="platform-card"><h4>Android</h4><p class="status testing">출시 준비 중</p>
+<dl><dt>지원 환경</dt><dd>Android 8.0+</dd><dt>지원 언어</dt><dd>영어 · 한국어 · 일본어 · 중국어 번체 · 러시아어</dd></dl></article></div></div>
+<div class="content-block android-test" id="join" data-section="android-test">
+<div class="section-heading"><h3>Android 비공개 테스트</h3><span class="status testing">모집 전</span></div><p>아직 테스터를 모집하지 않습니다. 모집을 시작하면 이곳에 참여 방법을 안내합니다.</p></div>
+<div class="content-block" id="contact" data-section="support"><h3>문의 및 지원</h3><p>데일리 퍼즐과 진도 저장, 시간 측정, 힌트, 보리 초대와 상점 이용 방법은 고객 지원에서 확인하세요.</p>
+<div class="actions"><a class="button secondary" href="support/index.html#korean">고객 지원 및 FAQ</a><a href="mailto:attostudio.support@gmail.com">attostudio.support@gmail.com</a></div></div>
+</section>
+<section id="english" lang="en" class="language-section">
+<div class="language-heading"><h2>English</h2><a href="#top">Back to top ↑</a></div>
+<nav class="section-nav" aria-label="On this page"><a href="#about-en">About the app</a><a href="#features-en">Key features</a><a href="#screenshots-en">Screenshots</a><a href="#download-en">Release and download</a><a href="#join-en">Android closed test</a><a href="#contact-en">Contact and support</a></nav>
+<div class="content-block" id="about-en" data-section="about"><h3>About the app</h3><p>A wolf is right next to a sheep. You know where to put the first piece of fence. Can you work out the rest?</p><p>Draw one closed loop along the edges of the grid. Each number tells you how many sides of its square need a line. The fence can turn, but it can’t branch or cross itself. Tap an edge or drag from dot to dot to draw. Mark an edge with × to rule it out.</p></div>
+<div class="content-block" id="features-en" data-section="features"><h3>Key features</h3>
+<ul class="features"><li><strong>Sheep &amp; Wolves</strong> — Keep every sheep inside and every wolf outside.</li><li><strong>Classic Loop</strong> — Work out where the loop goes using number clues alone.</li><li><strong>Alien Collector</strong> — Beam up only the items on the list. Open your collection to see what an alien thinks of each new find.</li><li>Play the stages in any order. Fresh daily puzzles arrive at midnight in Korea (UTC+9). Solve any of today’s puzzles to keep your streak going. Finish them all before the day ends to earn a stamp. You can revisit past puzzles in the calendar. Finish a puzzle to see your solve time and how many hints you used.</li><li>Stuck? Invite Bori the sheepdog to help. Bori marks unused edges with a small ×. The first invitation is free and lasts for replays of that puzzle. You get three free hints each day across all modes. Tap Hint to see where to look. You only spend a hint when you reveal new lines.</li><li>Solve puzzles offline without an account. Progress stays on your device. Visit the Shop to see your options for Bori and extra hints. Where available, purchases and rewarded ads are optional and require an internet connection. In Settings, change the language, switch to dark mode, make lines thicker or add picture labels.</li></ul></div>
+<div class="content-block" id="screenshots-en" data-section="screenshots"><h3>Screenshots</h3><p class="muted">Swipe or scroll sideways to see more screens.</p><ul class="shots"><li><img loading="lazy" src="img/en-sheep.png" width="1080" height="1920" alt="Sheep &amp; Wolves"></li><li><img loading="lazy" src="img/en-classic.png" width="1080" height="1920" alt="Classic Loop"></li><li><img loading="lazy" src="img/en-alien.png" width="1080" height="1920" alt="Alien Collector"></li><li><img loading="lazy" src="img/en-home.png" width="1080" height="1920" alt="Home screen"></li></ul></div>
+<div class="content-block" id="download-en" data-section="download"><h3>Release and download</h3><p>Downloads are not available yet. Store links will appear here at launch.</p><div class="platform-grid"><article class="platform-card"><h4>iPhone</h4><p class="status">Coming soon</p>
+<dl><dt>Requirements</dt><dd>iOS 16.0+</dd><dt>Languages</dt><dd>English, Korean, Japanese, Traditional Chinese and Russian</dd></dl></article><article class="platform-card"><h4>Android</h4><p class="status testing">Coming soon</p>
+<dl><dt>Requirements</dt><dd>Android 8.0+</dd><dt>Languages</dt><dd>English, Korean, Japanese, Traditional Chinese and Russian</dd></dl></article></div></div>
+<div class="content-block android-test" id="join-en" data-section="android-test">
+<div class="section-heading"><h3>Android closed test</h3><span class="status testing">Sign-up has not opened</span></div><p>We are not recruiting testers yet. Instructions will appear here when sign-up opens.</p></div>
+<div class="content-block" id="contact-en" data-section="support"><h3>Contact and support</h3><p>Visit support to learn about daily puzzles, saved progress, the timer, hints, Bori and the shop.</p>
+<div class="actions"><a class="button secondary" href="support/index.html#english">Support and FAQ</a><a href="mailto:attostudio.support@gmail.com">attostudio.support@gmail.com</a></div></div>
+</section>
+<section id="japanese" lang="ja" class="language-section">
+<div class="language-heading"><h2>日本語</h2><a href="#top">ページの先頭へ ↑</a></div>
+<nav class="section-nav" aria-label="ページ内メニュー"><a href="#about-ja">アプリ紹介</a><a href="#features-ja">主な機能</a><a href="#screenshots-ja">スクリーンショット</a><a href="#download-ja">配信状況とダウンロード</a><a href="#join-ja">Androidクローズドテスト</a><a href="#contact-ja">お問い合わせ・サポート</a></nav>
+<div class="content-block" id="about-ja" data-section="about"><h3>アプリ紹介</h3><p>羊のすぐ隣にオオカミがいます。まずはその間に柵を立てましょう。そこからどうつなげば、すべての羊を守れるでしょうか？</p><p>マスの数字は、周りの四辺に引く線の本数です。線を枝分かれさせたり交差させたりせず、ひとつの輪につなげましょう。 辺をタップするか、点から点へ指を滑らせて線を引きます。線を引かない辺には×を付けておきましょう。</p></div>
+<div class="content-block" id="features-ja" data-section="features"><h3>主な機能</h3>
+<ul class="features"><li><strong>羊とオオカミ</strong> — 羊はみんな柵の中へ。オオカミは一匹も入れないようにしましょう。</li><li><strong>基本のループ</strong> — 数字だけを手がかりに、輪を完成させましょう。</li><li><strong>宇宙人の地球集め</strong> — 頼まれた物だけを光線で回収しましょう。新しい物を集めるたびに、図鑑で宇宙人のちょっと不思議な観察メモが読めます。</li><li>ステージは好きな順番で遊べます。デイリー問題は毎日午前0時（日本時間）に更新されます。その日の問題をひとつでも解けば連続記録が伸び、当日中にすべて解けばスタンプがもらえます。過去の問題はカレンダーから復習できます。 解き終わると、クリアタイムとヒントの使用回数がわかります。</li><li>牧羊犬のボリを呼ぶと、もう線を引けない辺に小さな×を付けてくれます。初めての招待は無料で、その問題を解き直すときもボリが手伝ってくれます。無料ヒントは全モード合わせて毎日3回まで。「ヒント」をタップして、まずは注目する場所を確認しましょう。新しい線を表示したときだけヒントを消費します。</li><li>パズルは登録不要で、オフラインでも遊べます。進み具合は端末に保存されます。ボリや追加ヒントについてはショップをご覧ください。購入や報酬付き広告の視聴は任意で、利用にはインターネット接続が必要です。設定では言語や画面モードを切り替えたり、線を太くしたり、絵の名前を表示したりできます。</li></ul></div>
+<div class="content-block" id="screenshots-ja" data-section="screenshots"><h3>スクリーンショット</h3><p class="muted">横にスクロールすると、ほかの画面もご覧いただけます。</p><ul class="shots"><li><img loading="lazy" src="img/ja-sheep.png" width="1080" height="1920" alt="羊とオオカミ"></li><li><img loading="lazy" src="img/ja-classic.png" width="1080" height="1920" alt="基本のループ"></li><li><img loading="lazy" src="img/ja-alien.png" width="1080" height="1920" alt="宇宙人の地球集め"></li><li><img loading="lazy" src="img/ja-home.png" width="1080" height="1920" alt="ホーム画面"></li></ul></div>
+<div class="content-block" id="download-ja" data-section="download"><h3>配信状況とダウンロード</h3><p>現在はダウンロードできません。配信開始後、こちらにストアへのリンクを掲載します。</p><div class="platform-grid"><article class="platform-card"><h4>iPhone</h4><p class="status">配信準備中</p>
+<dl><dt>動作環境</dt><dd>iOS 16.0+</dd><dt>対応言語</dt><dd>英語・韓国語・日本語・中国語（繁体字）・ロシア語</dd></dl></article><article class="platform-card"><h4>Android</h4><p class="status testing">配信準備中</p>
+<dl><dt>動作環境</dt><dd>Android 8.0+</dd><dt>対応言語</dt><dd>英語・韓国語・日本語・中国語（繁体字）・ロシア語</dd></dl></article></div></div>
+<div class="content-block android-test" id="join-ja" data-section="android-test">
+<div class="section-heading"><h3>Androidクローズドテスト</h3><span class="status testing">募集開始前</span></div><p>現在、テスターの募集は行っていません。募集開始時に参加方法をこちらでご案内します。</p></div>
+<div class="content-block" id="contact-ja" data-section="support"><h3>お問い合わせ・サポート</h3><p>デイリー、進行状況の保存、タイマー、ヒント、ボリの招待、ショップについてはサポートをご覧ください。</p>
+<div class="actions"><a class="button secondary" href="support/index.html#japanese">サポート・よくあるご質問</a><a href="mailto:attostudio.support@gmail.com">attostudio.support@gmail.com</a></div></div>
+</section>
+<section id="chinese" lang="zh-Hant" class="language-section">
+<div class="language-heading"><h2>繁體中文（台灣）</h2><a href="#top">回到頂端 ↑</a></div>
+<nav class="section-nav" aria-label="本頁導覽"><a href="#about-zh-TW">遊戲介紹</a><a href="#features-zh-TW">主要功能</a><a href="#screenshots-zh-TW">遊戲截圖</a><a href="#download-zh-TW">上架與下載</a><a href="#join-zh-TW">Android 封閉測試</a><a href="#contact-zh-TW">聯絡與支援</a></nav>
+<div class="content-block" id="about-zh-TW" data-section="about"><h3>遊戲介紹</h3><p>大野狼就在綿羊旁邊！先在牠們之間畫下第一道圍欄。接下來該怎麼繞，才能保護所有綿羊？</p><p>每個數字代表這一格的四條邊中，有幾條需要畫線。把線段連成一個封閉的圈，不能分岔，也不能交叉。 點選一條邊畫線，或從一個格點拖曳到另一個格點。確定不用畫線的地方可以標上 ×。</p></div>
+<div class="content-block" id="features-zh-TW" data-section="features"><h3>主要功能</h3>
+<ul class="features"><li><strong>綿羊與大野狼</strong> — 圈住每一隻綿羊，把野狼全留在外面。</li><li><strong>經典圍欄</strong> — 只靠數字線索，找出完整的圈。</li><li><strong>外星人收集地球</strong> — 看清單，用光束圈起指定的物品，其他的都留在圈外。每收集到新物品，就能在圖鑑裡讀到外星人寫的趣味觀察筆記。</li><li>關卡可以自由挑選，想先玩哪一關都行。每日挑戰在韓國時間午夜（台灣時間晚上 11 點）更新。當天解出任一題就能累計連續天數，當天全部解完還能獲得印章。錯過的題目可以到月曆裡複習。 解開謎題後，就能看到過關時間和使用提示的次數。</li><li>邀請牧羊犬波里來幫忙，牠會在不能再畫線的地方標上小小的 ×。首次邀請免費，重玩同一題時波里也會陪你。所有模式每天共用三次免費提示。點「提示」可以先看看該注意哪裡，只有揭曉新線段時才會扣除提示次數。</li><li>不用註冊，離線也能解題，進度會儲存在裝置上。想讓波里陪你解更多題，或想補充提示，可以到商店看看。你可以自行決定是否購買或觀看獎勵廣告，這些功能需要網路連線。你也可以在設定中切換語言、開啟深色模式、加粗線條或顯示圖案名稱。</li></ul></div>
+<div class="content-block" id="screenshots-zh-TW" data-section="screenshots"><h3>遊戲截圖</h3><p class="muted">左右滑動或捲動即可查看更多遊戲畫面。</p><ul class="shots"><li><img loading="lazy" src="img/zh-hant-sheep.png" width="1080" height="1920" alt="綿羊與大野狼"></li><li><img loading="lazy" src="img/zh-hant-classic.png" width="1080" height="1920" alt="經典圍欄"></li><li><img loading="lazy" src="img/zh-hant-alien.png" width="1080" height="1920" alt="外星人收集地球"></li><li><img loading="lazy" src="img/zh-hant-home.png" width="1080" height="1920" alt="主畫面"></li></ul></div>
+<div class="content-block" id="download-zh-TW" data-section="download"><h3>上架與下載</h3><p>目前尚未開放下載。上架後會在這裡提供商店連結。</p><div class="platform-grid"><article class="platform-card"><h4>iPhone</h4><p class="status">準備上架中</p>
+<dl><dt>系統需求</dt><dd>iOS 16.0+</dd><dt>支援語言</dt><dd>英文、韓文、日文、繁體中文、俄文</dd></dl></article><article class="platform-card"><h4>Android</h4><p class="status testing">準備上架中</p>
+<dl><dt>系統需求</dt><dd>Android 8.0+</dd><dt>支援語言</dt><dd>英文、韓文、日文、繁體中文、俄文</dd></dl></article></div></div>
+<div class="content-block android-test" id="join-zh-TW" data-section="android-test">
+<div class="section-heading"><h3>Android 封閉測試</h3><span class="status testing">尚未開放報名</span></div><p>目前尚未招募測試人員。開放報名後，我們會在這裡說明如何參加。</p></div>
+<div class="content-block" id="contact-zh-TW" data-section="support"><h3>聯絡與支援</h3><p>如需瞭解每日挑戰、儲存進度、計時、提示、邀請波里或使用商店的方式，請參閱支援頁面。</p>
+<div class="actions"><a class="button secondary" href="support/index.html#chinese">支援與常見問題</a><a href="mailto:attostudio.support@gmail.com">attostudio.support@gmail.com</a></div></div>
+</section>
+<section id="russian" lang="ru" class="language-section">
+<div class="language-heading"><h2>Русский</h2><a href="#top">Наверх ↑</a></div>
+<nav class="section-nav" aria-label="На этой странице"><a href="#about-ru">Об игре</a><a href="#features-ru">Возможности</a><a href="#screenshots-ru">Снимки экрана</a><a href="#download-ru">Выпуск и загрузка</a><a href="#join-ru">Закрытое тестирование на Android</a><a href="#contact-ru">Связь и поддержка</a></nav>
+<div class="content-block" id="about-ru" data-section="about"><h3>Об игре</h3><p>Если овца и волк стоят в соседних клетках, между ними нужна ограда. Проведите первую линию и попробуйте обвести всё стадо одним контуром.</p><p>Число в клетке показывает, сколько из четырёх её сторон нужно обвести. Соедините линии в один замкнутый контур без развилок и пересечений. Касайтесь рёбер по одному или ведите пальцем от точки к точке. Отмечайте крестиком места, где точно нет линии.</p></div>
+<div class="content-block" id="features-ru" data-section="features"><h3>Возможности</h3>
+<ul class="features"><li><strong>Овцы и волки</strong> — Оставьте всех овец внутри ограды, а волков снаружи.</li><li><strong>Контур</strong> — Разгадайте головоломку, опираясь только на числа.</li><li><strong>Коллекция НЛО</strong> — Заберите лучом только предметы из списка. С каждой новой находкой в коллекции появляется забавная заметка инопланетянина о земных вещах.</li><li>Проходите уровни в любом порядке. Каждый день в полночь по корейскому времени (UTC+9) появляются новые задачи. Решите любую задачу дня, чтобы продолжить серию. Успеете решить все до конца дня — получите печать. К прошлым задачам можно вернуться через календарь. Решив задачу, вы увидите, сколько времени на неё ушло и сколько подсказок вы использовали.</li><li>Позовите овчарку Бори, и она отметит маленькими крестиками рёбра, на которых уже нельзя провести линию. Первое приглашение бесплатно. Бори поможет и при повторном решении этой задачи. Каждый день вам доступны три бесплатные подсказки на все режимы. Нажмите «Подсказка», чтобы узнать, куда посмотреть. Подсказка расходуется только при показе новых линий.</li><li>Решать задачи можно без интернета и регистрации. Прогресс сохраняется на устройстве. В магазине можно узнать о Бори и дополнительных подсказках. Если доступны покупки и реклама за награду, вы сами решаете, пользоваться ли ими. Для этого нужен интернет. В настройках можно сменить язык и тему, сделать линии толще и включить подписи к картинкам.</li></ul></div>
+<div class="content-block" id="screenshots-ru" data-section="screenshots"><h3>Снимки экрана</h3><p class="muted">Проведите по экрану вбок, чтобы увидеть другие снимки.</p><ul class="shots"><li><img loading="lazy" src="img/ru-sheep.png" width="1080" height="1920" alt="Овцы и волки"></li><li><img loading="lazy" src="img/ru-classic.png" width="1080" height="1920" alt="Контур"></li><li><img loading="lazy" src="img/ru-alien.png" width="1080" height="1920" alt="Коллекция НЛО"></li><li><img loading="lazy" src="img/ru-home.png" width="1080" height="1920" alt="Главный экран"></li></ul></div>
+<div class="content-block" id="download-ru" data-section="download"><h3>Выпуск и загрузка</h3><p>Скачать игру пока нельзя. Ссылки на магазины появятся здесь после выхода игры.</p><div class="platform-grid"><article class="platform-card"><h4>iPhone</h4><p class="status">Скоро</p>
+<dl><dt>Требования</dt><dd>iOS 16.0+</dd><dt>Языки</dt><dd>Английский, корейский, японский, китайский (традиционное письмо), русский</dd></dl></article><article class="platform-card"><h4>Android</h4><p class="status testing">Скоро</p>
+<dl><dt>Требования</dt><dd>Android 8.0+</dd><dt>Языки</dt><dd>Английский, корейский, японский, китайский (традиционное письмо), русский</dd></dl></article></div></div>
+<div class="content-block android-test" id="join-ru" data-section="android-test">
+<div class="section-heading"><h3>Закрытое тестирование на Android</h3><span class="status testing">Набор ещё не начался</span></div><p>Мы пока не набираем участников. Когда откроется запись, здесь появится инструкция.</p></div>
+<div class="content-block" id="contact-ru" data-section="support"><h3>Связь и поддержка</h3><p>В разделе поддержки можно узнать о задачах дня, сохранении прогресса, таймере, подсказках, приглашении Бори и магазине.</p>
+<div class="actions"><a class="button secondary" href="support/index.html#russian">Поддержка и частые вопросы</a><a href="mailto:attostudio.support@gmail.com">attostudio.support@gmail.com</a></div></div>
+</section>
+<footer><nav aria-label="정책 및 지원 · Policies and support"><a href="privacy/index.html">개인정보 처리방침 · Privacy Policy</a><a href="terms/index.html">이용약관 · Terms of Use</a><a href="support/index.html">고객 지원 · Support</a></nav><p>Atto Studio · <a href="mailto:attostudio.support@gmail.com">attostudio.support@gmail.com</a></p></footer>
+</main>
+</body>
+</html>
