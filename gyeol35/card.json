@@ -6,6 +6,7 @@
   "since": "2026-12-20",
   "links": [
     { "label": "Privacy Policy", "label_ko": "개인정보 처리방침", "href": "privacy/" },
+    { "label": "Terms of Use", "label_ko": "이용약관", "href": "terms/" },
     { "label": "Support", "label_ko": "고객 지원", "href": "support/" }
   ],
   "contact": "attostudio.support@gmail.com"
