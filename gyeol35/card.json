@@ -1,0 +1,12 @@
+{
+  "name": "GYEOL 35",
+  "name_ko": "결 35",
+  "summary": "A film camera for iPhone and Android. Choose from ten film looks, adjust exposure and save each shot as you go.",
+  "summary_ko": "10가지 필름 중 하나를 고르고 다이얼로 밝기를 맞춰 보세요. 한 장씩 찍어 바로 저장하는 iPhone·Android용 필름 카메라입니다.",
+  "since": "2026-12-20",
+  "links": [
+    { "label": "Privacy Policy", "label_ko": "개인정보 처리방침", "href": "privacy/" },
+    { "label": "Support", "label_ko": "고객 지원", "href": "support/" }
+  ],
+  "contact": "attostudio.support@gmail.com"
+}
